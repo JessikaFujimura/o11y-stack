@@ -1,5 +1,7 @@
 global:
   scrape_interval: 5s
+rule_files:                  # SLOs gerados pelo Sloth (vieram no import)
+  - /etc/sloth/regras.yml
 scrape_configs:
   - job_name: loja-api
     static_configs:
